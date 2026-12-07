@@ -1,0 +1,36 @@
+.sidebar{
+    width:230px;
+    min-height: 100vh;
+    background-color: #102d57;
+    color:white;
+    position: fixed;
+    left:0;
+    top:0;
+}
+.logo{
+    padding:25px 15px;
+    border-bottom: 1px solid #345070;
+}
+.logo h2{
+    margin:0;
+    font-size: 25px;
+}
+.logo p{
+    font-side:12px;
+
+}
+.menu{
+    margin-top:25px;
+
+}
+.menu-item{
+
+    padding:17px 20px;
+    curson: pointer;
+    font-size: 16px;
+}
+.menu-item:hover,
+.menu-item.active{
+    background-color: #1769ee;
+    border-radius: 6px;
+}
